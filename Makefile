@@ -3,7 +3,7 @@ NAME	= push_swap
 CC		= cc
 CFLAGS	= -Wall -Wextra -Werror -I. -Ilibft
 
-SRCS	= $(wildcard stratiges/*.c utils/*.c operations/*.c) main.c
+SRCS	= $(wildcard strategies/*.c parsing/*.c operations/*.c) main.c
 OBJS	= $(SRCS:.c=.o)
 
 LIBFT	= libft/libft.a
